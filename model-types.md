@@ -8,7 +8,7 @@ the 'grey' FBCNN models are designed for greyscale images, 'double grey' is for 
 
 The 'grey-15/25/50' models (for SCUNet) are also grayscale images with different levels of noise and detail preservation levels.
 
-he 'PSNR' variant of SCUNet tries to pixel-match the original image as closely as possible, so it looks mathematically 'right' but can look too smooth or dull.
+The 'PSNR' variant of SCUNet tries to pixel-match the original image as closely as possible, so it looks mathematically 'right' but can look too smooth or dull.
 
 'GAN' sacrifices near-perfect accuracy to add realistic textures or details, which can look more natural.
 
