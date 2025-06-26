@@ -16,7 +16,7 @@ SCUNet can also remove compression and GIF artifacts, but it doesn't support a v
 
 ## What are the other models for?
 
-Note: the base models, FBCNN_color and SCUNet's PSNR/GAN, are color models.
+Note: the base models, `FBCNN_color` and `SCUNet`'s `PSNR/GAN`, are color models.
 
 The "grey" FBCNN model is designed for greyscale images. "grey double" is also for greyscale but optimized for images saved and re-saved as JPEG. (e.g, edited/resized twice both saving as JPEG)
 
