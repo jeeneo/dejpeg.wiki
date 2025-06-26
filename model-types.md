@@ -14,7 +14,7 @@ SCUNet is more adept at removing noise (e.g. ISO noise, grainy looking, or speck
 
 SCUNet can also remove compression and GIF artifacts, but it doesn't support a variable amount of smoothing.
 
-# What are the other models for?
+## What are the other models for?
 
 Note: the base models, FBCNN_color and SCUNet's PSNR/GAN, are color models.
 
