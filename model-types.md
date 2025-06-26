@@ -2,7 +2,7 @@
 
 This app is designed to remove JPEG compression artifacts (FBCNN) and denoise images (SCUNet)
 
-however, this isn't "AI" or image upscaling, your images stay the same resolution. It's meant to provide a cleaner image, which can produce better results if you do use "AI enhancers", that can make them look uglier or create unpleasant artifacts/blending (my opinion).
+however, this isn't "AI" or image upscaling, your images stay the same resolution. It's meant to provide a cleaner image, which can produce better results if you do use "AI enhancers", but that can make them look uglier or create unpleasant artifacts/blending (my opinion).
 
 This app preserves details (mostly) and doesn't harm or ruin the final image.
 
