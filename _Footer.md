@@ -1,1 +1,0 @@
-(this is copied from the apps internal FAQ released in v2.5.0)
