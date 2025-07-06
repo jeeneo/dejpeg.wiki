@@ -21,7 +21,7 @@ For the time being, DeJPEG will only support 1x models, 2x, 4x, etc, ("upscaling
 
 Q: but jeeneo, why does X app work faster? its also is offline as well!
 
-A: some nonfree apps (eg. [SuperImage Pro](https://superimage.io), which has an Android version) use close source libraries, e.g. Snapdragon CPUs have Qualcomm's NPU/Hexagon processing APIs, which drastically improves interference (in this case, upscaling) time by a magnitude way better than CPU, however Qualcomm is very strict about how people use their library and would require me to give them tons of personal information (address, credit card number, et. al. which I am not comfortable with for a hobby app). That also means this app couldn't be open source (at least not fully) and could only be compiled by people who also have access to QComs library.
+A: some nonfree apps (eg. [SuperImage Pro](https://superimage.io), which has an Android version) use close source libraries, e.g. Snapdragon devices have Qualcomm's NPU/Hexagon processing APIs, which drastically improves interference (in this case, upscaling) time by a magnitude way better than CPU, however Qualcomm is very strict about how people use their library and would require me to give them tons of personal information (address, credit card number, et. al. which I am not comfortable with for a hobby app). That also means this app couldn't be open source (at least not fully) and could only be compiled by people who also have access to QComs library.
 
 ----
 
