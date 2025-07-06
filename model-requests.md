@@ -6,7 +6,7 @@ You can look at [OpenModelDB](https://openmodeldb.info/?t=scale%3A1)'s list for 
 
 Search the existing requested models before submitting
 
-Then, file an issue with the name of the model, and a link to its page, example:
+Then, file an [issue](https://github.com/jeeneo/dejpeg/issues/new) with the name of the model, and a link to its page, example:
 
 ----
 
