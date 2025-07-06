@@ -1,3 +1,5 @@
+### Model requests
+
 Please only request `1x` models, any 2x or more will be ignored and closed without warning
 
 You can look at [OpenModelDB](https://openmodeldb.info/?t=scale%3A1)'s list for `1x` models, or any other site that hosts models of that type.
@@ -15,7 +17,7 @@ Then, file an issue with the name of the model, and a link to its page, example:
 then a link to the model, followed by some optional remarks or concerns
 
 ----
-### 2x models???
+### 2x++ models when???
 
 For the time being, DeJPEG will only support 1x models, 2x, 4x, etc, ("upscaling" models) will not be officially supported as there are plenty of "super res AI enhancers" available, and so many models exist with many differing results of what is "good", and also requires more processing power and consumption for what it's worth, i'd recommend a desktop anyway since GPUs are better at that than phones.
 
