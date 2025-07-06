@@ -1,0 +1,26 @@
+please only request `1x` models, any 2x or more will be ignored and closed without warning
+
+you can look at [OpenModelDB](https://openmodeldb.info/?t=scale%3A1)'s list for `1x` models, or any other site that hosts models of that type.
+
+search the existing requested models before submitting
+
+then, file an issue with the name of the model, and a link to its page, example:
+
+
+(model name followed by what its application is)
+
+`Please add FatCatsv8, useful for making cats fatter!`
+
+----
+
+for the time being, DeJPEG will only support 1x models, 2x, 4x, etc, ("upscaling" models) will not be officially supported as there are plenty of "super res AI enhancers" available, and so many models exist with many differing results of what is "good", and also requires more processing power and consumption for what it's worth, i'd recommend a desktop anyway since GPUs are better at that than phones.
+
+Q: but jeeneo, why does X app work faster? its also is offline as well!
+
+A: some nonfree apps (eg. [SuperImage Pro](https://superimage.io), which has an Android version) use close source libraries, e.g. Snapdragon CPUs have Qualcomm's NPU/Hexagon processing APIs, which drastically improves interference (in this case, upscaling) time by a magnitude way better than CPU, however Qualcomm is very strict about how people use their library and would require me to give them tons of personal information (address, credit card number, et. al. which I am not comfortable with for a hobby app).
+
+that also means this app couldn't be open source (at least not fully) and could only be fully compiled by people who also have access to QComs library.
+
+----
+
+nevertheless you can always fork the app and add your own functionality, or even implement some close-source libraries for yourself, since this is just a UI for the ONNX runtime.
