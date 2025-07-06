@@ -16,7 +16,7 @@ Title: (model name followed by what its application is)
 
 Description: (a link to the model, followed by some optional remarks, concerns, or what you tried already)
 
-`I converted it using PTH2ONNX_alpha-beta_0.12-hotfix8 but the image of a flower came out looking like chicken jockey in your app!`
+`I converted it using PTH2ONNX_alpha-beta_0.12-hotfix8 but the image of a flower came out looking like chicken noodles in your app!`
 
 ----
 ### 2x++ models when???
