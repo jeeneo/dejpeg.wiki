@@ -8,8 +8,6 @@ Search the existing requested models before submitting
 
 Then, file an [issue](https://github.com/jeeneo/dejpeg/issues/new) with the name of the model, and a link to its page, example:
 
-----
-
 Title: (model name followed by what its application is)
 
 `Please add FatCatsv8, useful for making cats fatter!`
