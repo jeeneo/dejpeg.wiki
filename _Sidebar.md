@@ -1,6 +1,6 @@
 # sidebar
 
-### [home](wiki)
+### [home](https://github.com/jeeneo/dejpeg/wiki)
 
 ### [model types](model-types)
 - [what is this app for?](model-types#what-is-this-app-for)
