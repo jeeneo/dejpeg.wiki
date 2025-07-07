@@ -1,6 +1,6 @@
-# sidebar is here
+### sidebar is here
 
-[home](wiki)
+### [home](wiki)
 
-[model types](model-types)
+### [model types](model-types)
 - [What is this app for?](model-types#what-is-this-app-for)
