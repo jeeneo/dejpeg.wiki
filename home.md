@@ -10,5 +10,6 @@ where: on ur device
 
 who: you
 
+----
 
 see the sidebar for info regarding your query
