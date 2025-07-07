@@ -1,4 +1,4 @@
-### sidebar is here
+sidebar
 
 ### [home](wiki)
 
