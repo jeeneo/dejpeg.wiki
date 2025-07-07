@@ -33,4 +33,6 @@ The "PSNR" variant tries to pixel-match the original image as closely as possibl
 
 We (I) support other ONNX models (by essentially guessing the params) to allow you to run your own `1x` models without needing to compile it yourself. Neat huh?
 
-There's not much documentation for those simply because the original creator(s) didn't provide more than a basic description of what it was trained for, nonetheless, they will be added later on after the initial testing is completed.
+I (we) have our own library of pre-converted models under the [experimental](https://github.com/jeeneo/dejpeg-experimental) page.
+
+There's not much documentation for those simply because the original creator(s) didn't provide more than a basic description of what it was trained for, they will be added later on after the initial testing is completed.
