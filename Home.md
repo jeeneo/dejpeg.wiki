@@ -2,7 +2,7 @@ this explains more about DeJPEG
 
 what: fix ur low quality images
 
-why: because they look ugly ;-;
+why: cuz they look ugly ;-;
 
 how: using magic
 
