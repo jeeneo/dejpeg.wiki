@@ -1,4 +1,4 @@
-### Model requests
+### requests
 
 Please only request `1x` models, any 2x or more will be ignored and closed without warning
 
