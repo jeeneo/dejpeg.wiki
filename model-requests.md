@@ -1,6 +1,6 @@
 ### requests
 
-Please only request `1x` models, any 2x or more will be ignored and closed without warning
+Please only request `1x` models, any 2x or more requests will be given reasons for, but still closed.
 
 You can look at [OpenModelDB](https://openmodeldb.info/?t=scale%3A1)'s list for `1x` models, or any other site that hosts models of that type.
 
