@@ -11,7 +11,7 @@ It's meant to provide a cleaner image, which can produce better results if you d
 
 Use FBCNN for images that have JPEG compression (e.g. low-res images from Google, Pinterest, Instagram, that random forum, etc).
 
-The slider is only available for FBCNN models only and affects how much strength goes into removing compression, values around 30 to 50 produce good outputs, higher and it produces noticeably more smoothing.
+The slider is available for FBCNN models only, and affects how much strength goes into removing compression, values around 30 to 50 produce good outputs, higher and it produces noticeably more smoothing.
 
 The base model is Color, however, the "grey" FBCNN models, as the names imply, are for greyscale images, `grey double` is for images saved and re-saved as JPEG. (e.g, edited/resized twice both saving as JPEG)
 
