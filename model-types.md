@@ -15,7 +15,7 @@ Example below:
 
 <img width="509" height="390" alt="image" src="https://github.com/user-attachments/assets/de7e7da6-c5ab-4578-b43b-68ae9ee09d68" />
 
-(this image contains obvious JPEG compression but eagle-eyed viewers might be able to see the slight PNG compression in the 0% area as well)
+(this image contains obvious JPEG compression but eagle-eyed viewers might be able to see the slight PNG compression/banding in the 0% area as well)
 
 The slider is available for FBCNN models only, and affects how much strength goes into removing compression, values around 30/50 for minor compression, and 70+ for heavy removal, afterward it begins to get noticeably smoother.
 
