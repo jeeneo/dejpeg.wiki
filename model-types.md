@@ -7,17 +7,22 @@ It's meant to provide a cleaner image, which can produce better results if you d
 
 ## Which models to use?
 
-### FBCNN
+### [FBCNN](https://github.com/jiaxi-jiang/FBCNN)
 
-Use FBCNN for images that have JPEG compression (e.g. low-res images from Google, Pinterest, Instagram, that random forum, etc).
+Use for images that have JPEG compression (e.g. low-res images from Google, Pinterest, Instagram, that random forum, etc).
 
-The slider is available for FBCNN models only, and affects how much strength goes into removing compression, values around 30 to 50 produce good outputs, higher and it produces noticeably more smoothing.
+Example below:
 
-The base model is Color, however, the "grey" FBCNN models, as the names imply, are for greyscale images, `grey double` is for images saved and re-saved as JPEG. (e.g, edited/resized twice both saving as JPEG)
+<img width="509" height="390" alt="image" src="https://github.com/user-attachments/assets/de7e7da6-c5ab-4578-b43b-68ae9ee09d68" />
+(this image contains JPEG compression but keen-eyed viewers might be able to see the slight PNG compression in the 0% area as well)
 
-### SCUNet
+The slider is available for FBCNN models only, and affects how much strength goes into removing compression, values around 30/50 for minor compression, and 70+ for heavy removal, afterward it begins to get noticeably smoother.
 
-SCUNet is more adept at removing noise (e.g. ISO noise, grainy looking or speckled).
+The base model is `color`, the `grey` FBCNN models are for black and white images, `grey double` is for images saved and re-saved as JPEG. (edited/resized twice both saving as JPEG)
+
+### [SCUNet](https://github.com/cszn/SCUNet)
+
+`SCUNet` is more adept at removing noise (e.g. ISO noise, grainy looking or speckled).
 
 It can also remove compression and GIF artifacts, to some degree.
 
