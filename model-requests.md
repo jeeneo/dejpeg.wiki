@@ -27,4 +27,4 @@ A: some nonfree apps (eg. [SuperImage Pro](https://superimage.io), which has an 
 
 axtualle QNN SDK is freely downloadable, but models need to be specially converted.
 
-so yeah.. I'll probably add that sometime.
+FBCNN is not compatible, and im unsure of SCUNet, but most of these models are fixed-size input weights, meaning the image would be forcibly chunked at regardless of the size, so this is not going to be implemented anytime soon
